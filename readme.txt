@@ -1,1 +1,1 @@
-open nassira.py
+readme text
